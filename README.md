@@ -15,6 +15,7 @@ DueChase is a one-person project — product, design, code, and support are all 
 
 ## Also built
 
+- **Al Habib Fragrances** — a full e-commerce store I built for a friend's perfume shop: storefront, admin panel, Razorpay payments, order tracking, and security hardening throughout.
 - **Focuslock** — an Android app that blocks Instagram and YouTube for a set time. No cancel button, survives reboot, and can't be dodged. I built it to protect my own focus.
 
 ## My stack
